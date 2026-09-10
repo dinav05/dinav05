@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Diego 👋
 
-<!--
-**dinav05/dinav05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering MSc student at ETH Zürich.
 
-Here are some ideas to get you started:
+I build things around control systems, embedded systems, reinforcement learning,
+and whatever else seems interesting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working on:
+- Inverted pendulum RL
+- Embedded/control projects
+- Random experiments that seemed like a good idea
+
+🌐 dnaval.dev
